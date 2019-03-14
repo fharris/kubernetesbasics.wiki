@@ -1,3 +1,3 @@
-K8's concepts
-Docker
-Linux
+* K8's concepts
+* Docker
+* Linux
